@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- estyle.css-->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Universidad CEPROG</title>
+
+</head>
+
+<body>
+
+
+    <!---encabezado--->
+
+    <header class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid">
+
+                <a
+                    class="navbar-brand nombre-sitio"
+                    href="index.html">
+
+                    Estudiante CEPROG
+
+                </a>
+
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuUniversidad">
+
+                    <span class="navbar-toggler-icon"></span> <!-- span: agrupar una parte pequeña de un texto-->
+
+                </button>
+
+
+                <div
+                    class="collapse navbar-collapse"
+                    id="menuUniversidad">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="index.html">
+
+                                Inicio
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="universidad.html">
+
+                                Universidad CEPROG
+
+                            </a>
+                        </li>
+
+
+                        <!-- DROPDOWN (menú desplegable)muestra una lista de opciones o 
+                         enlaces solo cuando el usuario hace clic o pasa el cursor sobre un 
+                         elemento principal (como un botón o texto)-->
+
+                        <li class="nav-item dropdown">
+
+                            <a
+                                class="nav-link dropdown-toggle"
+                                href="#"
+                                data-bs-toggle="dropdown">
+
+                                Nuestros campus
+
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="campus.html">
+
+                                        Campus CEPROG
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="campus.html#palenque">
+
+                                        Campus Palenque
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="campus.html#tuxtla">
+
+                                        Campus Tuxtla
+
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="contacto.html">
+
+                                Contacto
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!--- contenido de la pagina-->
+
+    <main class="container">
+
+        <section class="universidad">
+
+
+            <!-- insertar imagen de logo -->
+
+            <div class="logo-universidad">
+
+                <img
+                    src="imagenes/logo1.png"
+                    alt="Logo CEPROG"
+                    class="img-fluid">
+
+            </div>
+
+
+            <!-- titulo principal -->
+
+            <div class="titulo-universidad">
+
+                <h1>
+                    Conoce sobre la
+                    <br>
+                    Universidad CEPROG
+                </h1>
+
+            </div>
+
+
+            <!-- informacion de la universidad -->
+
+            <div class="informacion-universidad">
+
+                <p>
+                    La Universidad CEPROG fue fundada el
+                    17 de febrero de 2006, en la ciudad de
+                    Tuxtla Gutiérrez, Chiapas.
+                </p>
+
+                <p>
+                    Con una visión emprendedora se promovió
+                    y consolidó en esta zona del sur un nuevo
+                    concepto de educación superior.
+                </p>
+
+                <h3>
+                    Objetivos de la Universidad CEPROG:
+                </h3>
+
+                <ol>
+
+                    <li>
+                        Crear, preservar y difundir la cultura
+                        en beneficio de la sociedad.
+                    </li>
+
+                    <li>
+                        Ofrecer e impartir educación profesional
+                        en el nivel superior.
+                    </li>
+
+                    <li>
+                        Fomentar, organizar y realizar investigación
+                        en todas sus formas.
+                    </li>
+
+                    <li>
+                        Diseñar planes y programas de estudio.
+                    </li>
+
+                    <li>
+                        Patrocinar, administrar y dirigir
+                        infraestructura educativa.
+                    </li>
+
+                </ol>
+
+            </div>
+
+
+            <!---insertar imagen-->
+
+            <div class="imagen-universidad">
+
+                <img
+                    src="imagenes/imagen2.jpg"
+                    alt="Universidad CEPROG"
+                    class="img-fluid">
+
+            </div>
+
+
+            <!---insertar boton--->
+
+            <div class="boton-universidad">
+
+                <a
+                    href="campus.html"
+                    class="btn btn-ceprog">
+
+                    Siguiente
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!---footer--->
+
+    <footer class="container">
+
+        <p>
+            Alumna: Sheyla Magali López Méndez
+        </p>
+
+    </footer>
+
+
+    <!---boststrap--->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!---ootstrap--->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!--style.css-->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Universidad CEPROG</title>
+
+</head>
+
+<body>
+
+
+    <!---encabezado--->
+
+    <header class="container">
+
+        <nav class="navbar navbar-expand-lg">
+
+            <div class="container-fluid">
+
+                <a
+                    class="navbar-brand nombre-sitio"
+                    href="index.html">
+
+                    Estudiante CEPROG
+
+                </a>
+
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuCampus">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+
+                <div
+                    class="collapse navbar-collapse"
+                    id="menuCampus">
+
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="index.html">
+
+                                Inicio
+
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a
+                                class="nav-link"
+                                href="universidad.html">
+
+                                Universidad CEPROG
+
+                            </a>
+                        </li>
+
+
+                        <!---dropdown(menú desplegable)muestra una lista de opciones o 
+                        enlaces solo cuando el usuario hace clic o pasa el cursor sobre un 
+                        elemento principal como un botón o texto--->
+
+                        <li class="nav-item dropdown">
+
+                            <a
+                                class="nav-link dropdown-toggle"
+                                href="#"
+                                data-bs-toggle="dropdown">
+
+                                Nuestros campus
+
+                            </a>
+
+                            <ul class="dropdown-menu">
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="campus.html">
+
+                                        Campus CEPROG
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="#palenque">
+
+                                        Campus Palenque
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a
+                                        class="dropdown-item"
+                                        href="#tuxtla">
+
+                                        Campus Tuxtla
+
+                                    </a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+
+                        <li class="nav-item">
+
+                            <a
+                                class="nav-link"
+                                href="contacto.html">
+
+                                Contacto
+
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!---contenido--->
+
+    <main class="container campus">
+
+        <h1>
+            Conoce nuestros campus
+        </h1>
+
+        <p class="descripcion-campus">
+
+            Te invitamos a conocer cada uno de nuestros
+            campus en el estado de Chiapas, donde encontrarás
+            la oportunidad de formarte y crecer profesionalmente.
+
+        </p>
+
+
+        <!---utilizaremos tarjetas para darle un diseño-->
+
+        <div class="row g-4 mt-4">
+
+
+            <!---contenido de campus palenque--->
+
+            <div
+                class="col-12 col-md-6"
+                id="palenque">
+
+                <div class="card tarjeta-campus h-100">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Campus Palenque
+                        </h2>
+
+                        <p class="card-text">
+
+                            Carretera Palenque-Pakalna
+                            <br>
+                            Km 26+500
+                            <br>
+                            Palenque, Chiapas
+                            <br>
+                            C.P. 29960
+                            <br><br>
+                            Teléfono: (916) 345 27 65
+
+                        </p>
+
+                        <a
+                            href="contacto.html"
+                            class="btn btn-ceprog">
+
+                            Contactar
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- contenido del parrafo de campus tuxtla-->
+
+            <div
+                class="col-12 col-md-6"
+                id="tuxtla">
+
+                <div class="card tarjeta-campus h-100">
+
+                    <div class="card-body">
+
+                        <h2 class="card-title">
+                            Campus Tuxtla
+                        </h2>
+
+                        <p class="card-text">
+
+                            Blvd. Ángel Albino Corzo
+                            1089-B
+                            <br>
+                            Col. La Salle 1
+                            <br>
+                            Tuxtla Gutiérrez, Chiapas
+                            <br>
+                            C.P. 29070
+                            <br><br>
+                            Teléfono: (961) 604 1363
+
+                        </p>
+
+                        <a
+                            href="contacto.html"
+                            class="btn btn-ceprog">
+
+                            Contactar
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="text-center">
+
+            <a
+                href="contacto.html"
+                class="btn btn-ceprog boton-campus">
+
+                Siguiente
+
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!---footer--->
+
+    <footer class="container">
+
+        <p>
+            Alumna: Sheyla Magali López Méndez
+        </p>
+
+    </footer>
+
+
+    <!-- bootstrap-->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
